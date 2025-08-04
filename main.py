@@ -40,3 +40,4 @@ weight_values = np.array([weight[1] for weight in my_list])
 plot(dates, weight_values)
 
 
+print("test")
